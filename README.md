@@ -55,7 +55,8 @@ Xem trực tiếp các bước: thêm `--play` vào lệnh trên.
 
 ## Deploy
 
-Production: https://bds-landing-page-two.vercel.app
+Production: https://bds-landing-page-two.vercel.app  
+Source: https://github.com/tien1776/bds-landing-page
 
 Project Vercel: `bds-landing-page` (team `clone-nguyen-cong-pc`). Cấu hình build nằm ở `vercel.json`; `.vercelignore` loại `node_modules`, `dist`, `property-demos` và `unslop-story` khỏi upload.
 

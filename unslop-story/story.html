@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="unslop-steps" content="Spacing, Color and icons, Type and copy, Details">
+<meta name="unslop-frame" content="0 0 1440">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green: #0d6b50;
+  --green-dark: #0a4c39;
+  --ink: #14231d;
+  --muted: #6d7b73;
+  --gold: #c9a45c;
+  --cream: #f7f7f3;
+  --line: #e5e9e5;
+  --deep: #0b241c;
+}
+html.s2 {
+  --green: #a34f32;
+  --ink: #211c17;
+  --muted: #857a6d;
+  --gold: #d8b9a6;
+  --cream: #f5f0e8;
+  --line: rgba(33,28,23,0.1);
+  --deep: #1c1814;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Be Vietnam Pro', sans-serif; font-size: 15px; line-height: 1.6; color: var(--ink); background: #fff; }
+svg { width: 18px; height: 18px; stroke-width: 2; flex-shrink: 0; }
+html.s2 svg { stroke-width: 1.5; }
+.wrap { width: 1200px; margin-inline: auto; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 20px; border: 0; border-radius: 10px; font-size: 14px; font-weight: 600; }
+.btn-primary { background: var(--green); color: #fff; }
+.btn-dark { background: #143a2d; color: #fff; height: 36px; font-size: 13px; padding-inline: 16px; }
+
+/* Original top bar and header */
+.topbar { height: 36px; background: var(--deep); color: rgba(255,255,255,.66); font-size: 12.5px; }
+.topbar .wrap { height: 36px; display: flex; align-items: center; justify-content: space-between; }
+.header { height: 78px; background: #fff; border-bottom: 1px solid var(--line); }
+.header .wrap { height: 78px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-mark { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--green); color: #fff; }
+.brand-text { font-size: 22px; font-weight: 700; letter-spacing: -.6px; }
+.nav { display: flex; gap: 30px; font-size: 14.5px; color: #35463d; }
+.header-actions { display: flex; align-items: center; gap: 16px; font-size: 14px; font-weight: 600; color: var(--green); }
+
+/* Original hero */
+.hero { position: relative; min-height: 760px; padding: 110px 0 80px; overflow: hidden; color: #fff; }
+.hero-bg { position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80') 72% center / cover; }
+.hero-solid { position: absolute; inset: 0; background: rgba(28,24,20,.62); opacity: 0; }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,29,22,.94) 0%, rgba(6,29,22,.74) 48%, rgba(6,29,22,.32) 100%), linear-gradient(0deg, rgba(6,29,22,.72), transparent 55%); }
+html.s2 .hero-overlay { opacity: 0; }
+html.s2 .hero-solid { opacity: 1; }
+.hero .wrap { position: relative; z-index: 1; }
+.hero-text { max-width: 730px; }
+.eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #dcc18a; }
+.eyebrow-line { width: 28px; height: 2px; background: var(--gold); }
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 67px; line-height: 1.14; font-weight: 600; letter-spacing: -.5px; margin: 20px 0 22px; }
+.hero h1 em { font-style: italic; color: #dfc58e; }
+.hero-text p { max-width: 610px; font-size: 16px; line-height: 1.75; color: rgba(255,255,255,.8); }
+.hero-tags { display: flex; gap: 10px; margin-top: 28px; }
+.hero-tags span { padding: 8px 15px; border: 1px solid rgba(255,255,255,.28); border-radius: 30px; background: rgba(255,255,255,.09); font-size: 13px; }
+.search-panel { margin-top: 46px; max-width: 1040px; display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 0; padding: 12px; background: #fff; border-radius: 14px; box-shadow: 0 26px 60px rgba(4,20,14,.28); }
+.search-field { padding: 7px 20px; border-right: 1px solid var(--line); }
+.search-field label { display: block; font-size: 12px; color: #8d998f; margin-bottom: 4px; }
+.search-field div { font-size: 15px; font-weight: 600; color: var(--ink); }
+.search-panel .btn { border-radius: 10px; padding-inline: 30px; }
+.hero-stats { display: flex; gap: 56px; max-width: 900px; margin-top: 46px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.18); }
+.hero-stats strong { display: block; font-size: 27px; font-weight: 700; }
+.hero-stats span { font-size: 13px; color: rgba(255,255,255,.64); }
+
+/* Original projects strip */
+.section { padding: 100px 0; }
+.section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 36px; }
+.section-head h2 { font-family: 'Playfair Display', serif; font-size: 44px; font-weight: 600; letter-spacing: -.5px; }
+.section-head h2 em { font-style: italic; color: var(--green); }
+.section-head p { max-width: 390px; font-size: 15px; line-height: 1.75; color: var(--muted); }
+.property-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.property-card { border: 1px solid #edf0eb; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 18px 40px rgba(16,45,34,.12); }
+.property-image { position: relative; height: 235px; overflow: hidden; }
+.property-image img { width: 100%; height: 100%; object-fit: cover; }
+.property-badge { position: absolute; top: 14px; left: 14px; padding: 6px 11px; border-radius: 5px; background: rgba(255,255,255,.95); color: var(--green); font-size: 10.5px; font-weight: 700; }
+.property-badge.hot { background: #c2410c; color: #fff; }
+.favorite { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; border: 0; border-radius: 18px; display: grid; place-items: center; background: rgba(255,255,255,.95); color: #5d6c64; }
+.property-body { padding: 22px; }
+.property-location { font-size: 13px; color: var(--muted); }
+.property-body h3 { font-size: 18px; margin: 10px 0 8px; }
+.property-code { font-family: ui-monospace, Menlo, monospace; font-size: 12px; color: var(--green); margin-right: 8px; }
+.property-price { font-size: 20px; font-weight: 700; color: var(--green); font-variant-numeric: tabular-nums; }
+.property-specs { display: flex; gap: 15px; padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--line); color: #67766d; font-size: 12.5px; }
+.property-link { display: inline-flex; margin-top: 18px; color: var(--green); font-size: 13.5px; font-weight: 600; }
+
+/* Pass 1 — spacing */
+html.s1 .hero { padding: 96px 0; }
+html.s1 .hero h1 { margin-bottom: 24px; }
+html.s1 .hero-tags { margin-top: 24px; }
+html.s1 .search-panel { margin-top: 48px; padding: 16px; }
+html.s1 .search-field { padding: 8px 16px; }
+html.s1 .hero-stats { margin-top: 48px; padding-top: 24px; gap: 48px; }
+html.s1 .section { padding: 96px 0; }
+html.s1 .property-grid { gap: 24px; }
+html.s1 .property-body { padding: 24px; }
+html.s1 .property-specs { gap: 16px; }
+
+/* Pass 2 — color and icons: variables above, plus shadow and scrim */
+
+/* Pass 3 — type and copy */
+html.s3 .eyebrow { font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; }
+html.s3 h1, html.s3 h2 { font-family: 'Be Vietnam Pro', sans-serif; font-weight: 500; letter-spacing: -.02em; }
+html.s3 .hero h1 { font-size: 56px; line-height: 1.06; }
+html.s3 .brand-text { font-size: 18px; font-weight: 500; letter-spacing: 0; }
+html.s3 .hero-stats strong, html.s3 .property-price { font-weight: 500; }
+html.s3 .property-price { font-size: 24px; color: var(--ink); }
+html.s3 .section-head h2 { font-size: 36px; line-height: 1.15; }
+html.s3 .property-body h3 { font-weight: 500; font-size: 17px; }
+
+/* Pass 4 — details */
+html.s4 .search-panel { border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+html.s4 .search-panel .btn { border-radius: 8px; }
+html.s4 .property-card { border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.05); }
+html.s4 .favorite { border-radius: 8px; background: var(--card, #fffdf9); }
+html.s4 .property-code { color: #a34f32; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="swap" data-at="3"><span class="from">Nền tảng bất động sản uy tín hàng đầu Việt Nam</span><span class="to">Tư vấn mua, thuê và đầu tư bất động sản</span></span>
+    <span>1900 6868 · hello@novahome.vn</span>
+  </div>
+</div>
+
+<div class="header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+      </span>
+      <span class="brand-text">NovaHome</span>
+    </div>
+    <div class="nav">Trang chủ&nbsp;&nbsp;&nbsp;Dự án&nbsp;&nbsp;&nbsp;Về chúng tôi&nbsp;&nbsp;&nbsp;Dịch vụ&nbsp;&nbsp;&nbsp;Khách hàng</div>
+    <div class="header-actions">1900 6868&nbsp;&nbsp;<span class="btn btn-dark">Đăng tin</span></div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-solid"></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="eyebrow" data-gap="hero" data-slop="Uppercase label">
+        <span class="eyebrow-line"></span>
+        <span class="swap" data-at="3"><span class="from">BẤT ĐỘNG SẢN CAO CẤP VIỆT NAM</span><span class="to">NovaHome — mua, thuê, đầu tư</span></span>
+      </div>
+      <h1 data-gap="hero" data-slop="Italic headline">
+        <span class="swap" data-at="3"><span class="from">Tìm tổ ấm mơ ước,<br><em>đầu tư sinh lời.</em></span><span class="to">Tìm nhà ở và đầu tư<br>tại Hà Nội, TP. Hồ Chí Minh và Đà Nẵng</span></span>
+      </h1>
+      <p data-gap="hero">
+        <span class="swap" data-at="3"><span class="from">Khám phá hơn 2.400+ bất động sản được thẩm định kỹ lưỡng tại Hà Nội, TP. Hồ Chí Minh và Đà Nẵng. Đồng hành cùng bạn từ tìm kiếm đến chốt giao dịch.</span><span class="to">Xem nhà phố, căn hộ, biệt thự và đất nền đã được đối chiếu thông tin. Lọc theo nhu cầu rồi liên hệ xem thực tế.</span></span>
+      </p>
+      <div class="hero-tags" data-gap="hero" data-out="3" data-slop="Three chips">
+        <span>Biệt thự cao cấp</span><span>Căn hộ trung tâm</span><span>Nhà view biển</span>
+      </div>
+      <div class="search-panel" data-gap="hero" data-radius data-slop="Tinted shadow">
+        <div class="search-field"><label>Loại bất động sản</label><div>Tất cả</div></div>
+        <div class="search-field"><label>Khu vực</label><div>Tất cả</div></div>
+        <div class="search-field"><label>Ngân sách</label><div>Tất cả</div></div>
+        <button class="btn btn-primary">Tìm kiếm</button>
+      </div>
+      <div class="hero-stats" data-gap="hero">
+        <div><strong>12+</strong><span>Năm kinh nghiệm</span></div>
+        <div><strong>2.400+</strong><span>Giao dịch thành công</span></div>
+        <div><strong>98%</strong><span>Khách hàng hài lòng</span></div>
+        <div><strong>35+</strong><span>Chuyên viên tư vấn</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2><span class="swap" data-at="3"><span class="from">Bất động sản đáng mơ ước</span><span class="to">Nhà đang mở bán</span></span></h2>
+      <p>Những lựa chọn được chúng tôi tuyển chọn kỹ lưỡng, cập nhật mới nhất và sẵn sàng để bạn đi xem ngay hôm nay.</p>
+    </div>
+    <div class="property-grid">
+      <article class="property-card" data-radius>
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80" alt="Biệt thự">
+          <span class="property-badge hot" data-out="3" data-slop="Loud badge">HOT</span>
+          <span class="favorite" data-radius></span>
+        </div>
+        <div class="property-body">
+          <div class="property-location">Long Biên, Hà Nội</div>
+          <h3><span class="property-code" data-in="4">BT-01</span>Biệt thự Vinhomes Riverside</h3>
+          <div class="property-price">18,5 tỷ</div>
+          <div class="property-specs"><span>5 phòng ngủ</span><span>4 WC</span><span>320 m²</span></div>
+          <a class="property-link">Xem chi tiết</a>
+        </div>
+      </article>
+      <article class="property-card">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Căn hộ">
+          <span class="property-badge" data-out="3">MỚI</span>
+          <span class="favorite"></span>
+        </div>
+        <div class="property-body">
+          <div class="property-location">Quận 1, TP. Hồ Chí Minh</div>
+          <h3><span class="property-code" data-in="4">CN-02</span>Căn hộ The Metropole</h3>
+          <div class="property-price">6,2 tỷ</div>
+          <div class="property-specs"><span>3 phòng ngủ</span><span>2 WC</span><span>98 m²</span></div>
+          <a class="property-link">Xem chi tiết</a>
+        </div>
+      </article>
+      <article class="property-card">
+        <div class="property-image">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80" alt="Nhà phố">
+          <span class="property-badge" data-out="3">BÁN CHẠY</span>
+          <span class="favorite"></span>
+        </div>
+        <div class="property-body">
+          <div class="property-location">Bình Thạnh, TP. Hồ Chí Minh</div>
+          <h3><span class="property-code" data-in="4">NH-03</span>Nhà phố Vinhomes Central Park</h3>
+          <div class="property-price">9,8 tỷ</div>
+          <div class="property-specs"><span>4 phòng ngủ</span><span>3 WC</span><span>145 m²</span></div>
+          <a class="property-link">Xem chi tiết</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

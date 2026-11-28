@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Video demo được tạo lại bằng: node property-demos/build-tour.mjs all
+# Bản phục vụ nằm ở public/videos/ nên không cần đẩy bản trung gian.
+property-demos/*/images/
+property-demos/*/smooth-*.mp4
+property-demos/*/tour.mp4
+property-demos/*/arial.ttf
+property-demos/*/cap-*.txt
